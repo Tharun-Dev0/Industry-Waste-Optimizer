@@ -1,0 +1,5 @@
+{
+  "name": "Industrial Waste Optimizer",
+  "description": "India's industries waste ₹10K Cr yearly in recoverable materials. This Gemini 3 agentic app analyzes waste photos+logs to generate industrial 3Rs plans with ROI calculations.\n\nTECHNICAL: Multimodal vision (waste identification) + long-context reasoning (production optimization) + agentic workflow (Reduce→Reuse→Recycle cascade). Handles cement dust→bricks, scrap→filament use-cases.",
+  "requestFramePermissions": []
+}
